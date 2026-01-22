@@ -1,0 +1,4 @@
+﻿  GameLogic.cpp
+C:\Users\kamen\source\repos\Project_Santase\Project_Santase\GameLogic.cpp(140,1): warning C4715: 'doesRoundContinue': not all control paths return a value
+C:\Users\kamen\source\repos\Project_Santase\Project_Santase\GameLogic.cpp(362,1): warning C4715: 'startRound': not all control paths return a value
+  Project_Santase.vcxproj -> C:\Users\kamen\source\repos\Project_Santase\x64\Debug\Project_Santase.exe
